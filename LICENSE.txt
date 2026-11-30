@@ -1,0 +1,99 @@
+================================================================================
+YamAI — SON KULLANICI LİSANS SÖZLEŞMESİ (ÜCRETSİZ KAPALI KAYNAK / FREEWARE)
+================================================================================
+
+Telif Hakkı © 2026 Bilal Habeş SARI. Tüm hakları saklıdır.
+
+YamAI ("Yazılım") uygulamasını indirerek, kurarak veya çalıştırarak aşağıdaki
+lisans koşullarını kabul etmiş sayılırsınız. Bu koşulları kabul etmiyorsanız
+Yazılımı kullanmayınız ve cihazınızdan siliniz.
+
+1. LİSANS KAPSAMI (ÜCRETSİZ KİŞİSEL KULLANIM)
+   Geliştirici (Bilal Habeş SARI), size Yazılımın derlenmiş yürütülebilir
+   sürümünü (YamAI.exe) yalnızca kişisel, ticari olmayan amaçlarla kendi
+   cihazınızda kullanmanız için ücretsiz, münhasır olmayan, devredilemez ve
+   geri alınabilir bir kullanım lisansı verir.
+
+2. KISITLAMALAR VE ÜÇÜNCÜ PARTİ AÇIK KAYNAK İSTİSNASI
+   Aşağıdaki eylemler geliştiricinin açık yazılı izni olmaksızın yasaktır:
+   a) Yazılımı satmak, kiralamak, ücretli bir hizmetin parçası hâline getirmek
+      veya ticari amaçla kullanmak;
+   b) Yazılımı değiştirmek, yamamak, türev eser oluşturmak veya resmi GitHub
+      dağıtım kanalı dışında değiştirilmiş biçimde yeniden dağıtmak;
+   c) YamAI'nin özgün kapalı kaynak kodlarını tersine mühendislikle çözmek
+      (reverse engineering), kaynak koda dönüştürmek (decompile) veya
+      ayrıştırmak (disassemble).
+
+   ÖNEMLİ İSTİSNA: Yukarıdaki (c) bendindeki tersine mühendislik ve değişiklik
+   kısıtlaması YALNIZCA YamAI'nin özgün kapalı kaynak kodları için geçerlidir.
+   YamAI.exe ile birlikte dağıtılan tüm üçüncü parti açık kaynak bileşenler
+   kendi lisanslarına (paketteki THIRD_PARTY_LICENSES.txt dosyasına) tabidir ve
+   bu sözleşme, ilgili açık kaynak lisansların kullanıcıya tanıdığı hakları
+   kısıtlamaz.
+
+3. TELİF, İŞLEME/ÇEVİRİ ÇIKTILARI VE KORSAN YAZILIM POLİTİKASI (FSEK & BERN)
+   - YamAI hazır oyun yaması, telifli oyun metni, oyun ikili dosyası (DLL vb.)
+     veya tescilli yazı tipi (font) dağıtmaz.
+   - Yazılım yalnızca kullanıcının yasal olarak sahip olduğu, hile korumasız
+     tek oyunculu oyunlarda şahsi kullanım (5846 sayılı FSEK m. 38) amacıyla
+     yerel yerelleştirme yapabilen nötr bir araçtır. Korsan yazılımı
+     desteklemez.
+   - Kullanıcının kendi bilgisayarında ürettiği Türkçe çeviri/işleme metinleri
+     ile yerel Windows sistem fontları veya oyun dosyaları kullanılarak
+     oluşturulan yama çıktıları, ilgili hak sahiplerinin 5846 sayılı FSEK
+     (m. 21) ve Bern Sözleşmesi kapsamındaki işleme ve yayma haklarına tabidir;
+     yalnızca şahsi kullanım içindir, ticari amaçla kullanılamaz, kamuya açık
+     biçimde paylaşılamaz veya üçüncü kişilerle dağıtılamaz.
+
+4. ŞİFRE, DRM VE HİLE KORUMASI POLİTİKASI
+   - YamAI şifreli oyun arşivlerini (AES-256 vb.) çözmez; dijital hak yönetimi
+     (DRM) sistemlerini, teknolojik koruma önlemlerini (5846 sayılı FSEK Ek m. 4,
+     WIPO WCT m. 11, ABD DMCA §1201) veya hile korumalarını (EAC, BattlEye,
+     Vanguard vb.) kırmaz ya da atlatmaz.
+   - Çevrimiçi veya aktif hile korumalı oyunlarda yazma/yama işlemleri kilitli
+     tutulur. Oyunların hizmet şartlarına (EULA/ToS) uyum tamamen kullanıcının
+     sorumluluğundadır.
+
+5. GİZLİLİK, SIFIR TELEMETRİ VE 6698 SAYILI KVKK BİLDİRİMİ
+   - YamAI, geliştiriciye veya üçüncü taraf analitik/izleme sunucularına hiçbir
+     telemetri, kullanım istatistiği, cihaz bilgisi ya da kişisel veri toplamaz
+     ve göndermez. 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK)
+     kapsamında geliştirici veri sorumlusu sıfatıyla herhangi bir kişisel veri
+     işlemez.
+   - Çeviri işlemi kullanıcının kendi Google Gemini API anahtarıyla doğrudan
+     kullanıcının cihazı ile Google sunucuları (generativelanguage.googleapis.com)
+     arasında gerçekleşir. API anahtarı, yerel veritabanı (yamai.db), ayarlar
+     (settings.json) ve yedekler yalnızca kullanıcının kendi cihazında saklanır.
+     Bu verilerin güvenliği, Google sunucularına yapılan aktarımlar ve Google
+     Gemini API Hizmet Şartlarına (18+ yaş ve bölge koşulları dâhil) uyum
+     tamamen kullanıcının kendi sorumluluğundadır.
+
+6. MARKA BİLDİRİMİ (6769 SAYILI SMK)
+   - YamAI bağımsız bir yazılımdır. Google, Steam, Epic Games, GOG, Xbox,
+     Ubisoft veya adı geçen diğer oyun/motor markalarıyla hiçbir resmi
+     bağlantısı, ortaklığı, onayı ya da sponsorluğu yoktur.
+   - Adı geçen tüm ticari markalar, dijital mağaza ve oyun motoru isimleri
+     yalnızca teknik uyumluluk ve tanımlama amacıyla (6769 sayılı SMK m. 7/5)
+     anılmaktadır; tüm marka hakları ilgili hak sahiplerine aittir.
+
+7. GARANTİ REDDİ, SORUMLULUK SINIRLAMASI (AS-IS / 6098 SAYILI TBK) VE YEDEKLEME
+   - YAZILIM, TİCARİ ELVERİŞLİLİK, BELİRLİ BİR AMACA UYGUNLUK VEYA İHLAL ETMEME
+     GARANTİLERİ DÂHİL ANCAK BUNLARLA SINIRLI OLMAMAK ÜZERE, AÇIK VEYA ZIMNİ
+     HİÇBİR GARANTİ VERİLMEKSİZİN "OLDUĞU GİBİ" (AS-IS) SUNULUR.
+   - Uygulanabilir mevzuatın (6098 sayılı TBK m. 115 dâhil) izin verdiği azami
+     ölçüde; oyun güncellemeleri, kayıt/dosya uyumsuzlukları, veri kaybı, API
+     kota veya ücretlendirme değişiklikleri ya da kullanıcı kaynaklı hatalardan
+     doğabilecek doğrudan veya dolaylı zararlardan geliştirici sorumlu
+     tutulamaz.
+   - YamAI otomatik SHA-256 yedekleme sunsa dahi, kullanıcı herhangi bir yama
+     işleminden önce kendi oyun ve kayıt dosyalarının bağımsız yedeğini almaktan
+     bizzat sorumludur.
+
+8. HAK SAHİBİ BİLDİRİMLERİ (DMCA §512 / 5846 SAYILI FSEK)
+   Telif hakkı, ticari marka veya diğer fikrî mülkiyet haklarının ihlal
+   edildiğini düşünen hak sahipleri, bildirim ve kaldırma taleplerini doğrudan:
+   - Bu projenin GitHub deposundaki "Issues" sekmesi üzerinden, veya
+   - GitHub'ın resmi DMCA bildirim sistemi (https://github.com/contact/dmca-takedown)
+     aracılığıyla iletebilirler.
+   Geçerli bildirimler incelenerek gerekli kaldırma/düzeltme işlemleri derhâl
+   uygulanır.
