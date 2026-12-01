@@ -1,4 +1,4 @@
-# YamAI v1.0.0 — Türkçe Oyun Yama Stüdyosu
+# YamAI v1.0.1 — Türkçe Oyun Yama Stüdyosu
 
 **YamAI**, Steam, Epic Games, GOG, Xbox PC ve Ubisoft Connect kütüphanelerindeki tek oyunculu ve hile korumasız PC oyunlarını otomatik tarayan, bilgisayarının ekran kartını **hiç yormadan (%0 GPU — Bulut API)** doğal Türkçe yamalar hazırlamanı sağlayan Windows masaüstü uygulamasıdır.
 

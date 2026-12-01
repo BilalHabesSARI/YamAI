@@ -1,4 +1,4 @@
-# YamAI v1.0.0 — Türkçe Kullanım Rehberi
+# YamAI v1.0.1 — Türkçe Kullanım Rehberi
 
 Bu rehber, **YamAI** uygulamasını Windows bilgisayarında ek kurulum yapmadan çalıştırman ve yasal olarak sahip olduğun tek oyunculu oyunlar için güvenle Türkçe yama hazırlaman için hazırlanmıştır.
 

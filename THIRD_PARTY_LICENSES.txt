@@ -1,5 +1,5 @@
 ================================================================================
-YamAI v1.0.0 — ÜÇÜNCÜ PARTİ AÇIK KAYNAK VE ÇALIŞMA ZAMANI LİSANS BİLDİRİMLERİ
+YamAI v1.0.1 — ÜÇÜNCÜ PARTİ AÇIK KAYNAK VE ÇALIŞMA ZAMANI LİSANS BİLDİRİMLERİ
 THIRD-PARTY SOFTWARE LICENSES AND NOTICES
 ================================================================================
 
@@ -12,6 +12,8 @@ yerine getirir.
 ÖNEMLİ ZORUNLU KREDİLER VE ÖZEL BİLDİRİMLER:
 - FreeType Project Credit (FTL):
   "Portions of this software are copyright © The FreeType Project (www.freetype.org). All rights reserved."
+- Independent JPEG Group Credit (libjpeg-turbo / IJG):
+  "This software is based in part on the work of the Independent JPEG Group."
 - Mozilla Public License 2.0 (certifi / Mozilla CA Root Certificates):
   YamAI.exe, değiştirilmemiş certifi==2026.11.20 paketini (MPL-2.0) içerir.
   Kaynak kodu: https://github.com/certifi/python-certifi
